@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi Screen Recorder — Tải xuống cho Windows</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="badge" id="version-badge">Phiên bản v1.2.0 (build 2) · Windows 10/11</div>
+      <h1>Multi Screen Recorder</h1>
+      <p class="subtitle">
+        Quay độc lập nhiều màn hình mượt mà đến 60 FPS, tách riêng âm thanh từng ứng dụng,
+        tích hợp sẵn FFmpeg và tự động cập nhật chỉ với một nút bấm.
+      </p>
+      <div class="cta-group">
+        <a id="download-btn" class="btn-download" href="https://github.com/khang004/MultiScreenRecorder/releases/download/v1.2.0/MultiScreenRecorder-Setup-v1.2.0-b2.exe">
+          <span>⬇ Tải xuống (.exe)</span>
+        </a>
+        <a class="btn-secondary" href="https://github.com/khang004/MultiScreenRecorder/releases" target="_blank" rel="noopener">
+          Xem tất cả phiên bản
+        </a>
+      </div>
+      <p class="meta" id="meta-info">
+        MultiScreenRecorder-Setup-v1.2.0-b2.exe · ~107 MB · Cài đặt không cần quyền Admin, không cần cài .NET hay FFmpeg
+      </p>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h3>Quay mượt &amp; không nhấp nháy</h3>
+        <p>Sử dụng DXGI Desktop Duplication (ddagrab) cùng mã hóa GPU NVENC / CPU libx264, tự nhận diện màn hình và Hz.</p>
+      </div>
+      <div class="card">
+        <h3>Tách tiếng theo ứng dụng</h3>
+        <p>Thu riêng tiếng từng giả lập hoặc trình duyệt bằng WASAPI Process Loopback, tự bù trễ để không lệch hình.</p>
+      </div>
+      <div class="card">
+        <h3>Cài là dùng ngay</h3>
+        <p>Đóng gói sẵn toàn bộ FFmpeg và .NET Runtime bên trong bộ cài. Tự kiểm tra và cập nhật phiên bản mới từ GitHub Releases.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Multi Screen Recorder · <a href="https://github.com/khang004/MultiScreenRecorder/releases">GitHub Releases</a></p>
+    </footer>
+  </main>
+
+  <script>
+    (async () => {
+      try {
+        const res = await fetch("https://api.github.com/repos/khang004/MultiScreenRecorder/releases/latest");
+        if (!res.ok) return;
+        const data = await res.json();
+        const exe = (data.assets || []).find(a => a.name && a.name.toLowerCase().endsWith(".exe"));
+        if (!exe) return;
+        const mb = (exe.size / (1024 * 1024)).toFixed(1);
+        document.getElementById("download-btn").href = exe.browser_download_url;
+        document.getElementById("version-badge").textContent = `Phiên bản mới nhất: ${data.tag_name} · Windows 10/11`;
+        document.getElementById("meta-info").textContent = `${exe.name} · ${mb} MB · Cài đặt không cần quyền Admin, không cần cài .NET hay FFmpeg`;
+      } catch {}
+    })();
+  </script>
+</body>
+</html>
