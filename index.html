@@ -1,52 +1,57 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Multi Screen Recorder — Tải xuống cho Windows</title>
+  <meta name="description" content="Quay riêng từng màn hình trên Windows, tách tiếng theo ứng dụng, tối đa 60 FPS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container">
-    <section class="hero">
-      <div class="badge" id="version-badge">Phiên bản v1.2.0 (build 2) · Windows 10/11</div>
+  <main>
+    <header class="hero">
       <h1>Multi Screen Recorder</h1>
-      <p class="subtitle">
-        Quay độc lập nhiều màn hình mượt mà đến 60 FPS, tách riêng âm thanh từng ứng dụng,
-        tích hợp sẵn FFmpeg và tự động cập nhật chỉ với một nút bấm.
-      </p>
-      <div class="cta-group">
-        <a id="download-btn" class="btn-download" href="https://github.com/khang004/MultiScreenRecorder/releases/download/v1.2.0/MultiScreenRecorder-Setup-v1.2.0-b2.exe">
-          <span>⬇ Tải xuống (.exe)</span>
-        </a>
-        <a class="btn-secondary" href="https://github.com/khang004/MultiScreenRecorder/releases" target="_blank" rel="noopener">
-          Xem tất cả phiên bản
-        </a>
+      <p class="lead">Mỗi màn hình một video, mỗi video chỉ có tiếng của ứng dụng bạn chọn.</p>
+      <div class="actions">
+        <a id="download-btn" class="btn primary" href="https://github.com/khang004/MultiScreenRecorder/releases/download/v1.2.0/MultiScreenRecorder-Setup-v1.2.0-b2.exe">Tải cho Windows</a>
+        <a class="btn" href="https://github.com/khang004/MultiScreenRecorder/releases" target="_blank" rel="noopener">Xem tất cả phiên bản</a>
       </div>
-      <p class="meta" id="meta-info">
-        MultiScreenRecorder-Setup-v1.2.0-b2.exe · ~107 MB · Cài đặt không cần quyền Admin, không cần cài .NET hay FFmpeg
-      </p>
-    </section>
+      <p class="small" id="version-badge">Phiên bản v1.2.0 (build 2) · Windows 10/11</p>
+      <p class="small" id="meta-info">MultiScreenRecorder-Setup-v1.2.0-b2.exe · ~107 MB · Cài đặt không cần quyền Admin, không cần cài .NET hay FFmpeg</p>
+    </header>
+
+    <figure class="stage" aria-label="Minh họa: hai màn hình được quay thành hai video có tiếng riêng">
+      <div class="screen one">
+        <div class="display"><span class="rec">Đang quay</span><b>Màn hình 1</b></div>
+        <div class="track"><span>Tiếng ứng dụng A</span><i></i></div>
+      </div>
+      <div class="screen two">
+        <div class="display"><span class="rec">Đang quay</span><b>Màn hình 2</b></div>
+        <div class="track"><span>Tiếng ứng dụng B</span><i></i></div>
+      </div>
+    </figure>
 
     <section class="features">
-      <div class="card">
-        <h3>Quay mượt &amp; không nhấp nháy</h3>
-        <p>Sử dụng DXGI Desktop Duplication (ddagrab) cùng mã hóa GPU NVENC / CPU libx264, tự nhận diện màn hình và Hz.</p>
-      </div>
-      <div class="card">
-        <h3>Tách tiếng theo ứng dụng</h3>
-        <p>Thu riêng tiếng từng giả lập hoặc trình duyệt bằng WASAPI Process Loopback, tự bù trễ để không lệch hình.</p>
-      </div>
-      <div class="card">
-        <h3>Cài là dùng ngay</h3>
-        <p>Đóng gói sẵn toàn bộ FFmpeg và .NET Runtime bên trong bộ cài. Tự kiểm tra và cập nhật phiên bản mới từ GitHub Releases.</p>
-      </div>
+      <article>
+        <h2>Quay mượt, không nhấp nháy</h2>
+        <p>Tối đa 60 FPS bằng DXGI Desktop Duplication (ddagrab), mã hóa bằng GPU NVENC hoặc CPU libx264. Tự nhận diện màn hình và tần số quét.</p>
+      </article>
+      <article>
+        <h2>Tách tiếng theo ứng dụng</h2>
+        <p>Thu riêng tiếng từng giả lập hoặc trình duyệt bằng WASAPI Process Loopback, tự bù trễ để khớp với hình.</p>
+      </article>
+      <article>
+        <h2>Cài là dùng ngay</h2>
+        <p>Bộ cài có sẵn FFmpeg và .NET Runtime. Bản mới được kiểm tra và cập nhật từ GitHub Releases.</p>
+      </article>
     </section>
-
-    <footer>
-      <p>Multi Screen Recorder · <a href="https://github.com/khang004/MultiScreenRecorder/releases">GitHub Releases</a></p>
-    </footer>
   </main>
+
+  <footer>
+    <a href="https://github.com/khang004/MultiScreenRecorder">Mã nguồn trên GitHub</a>
+  </footer>
 
   <script>
     (async () => {
