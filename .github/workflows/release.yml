@@ -48,7 +48,7 @@ jobs:
         run: |
           $ffZip = "$env:TEMP\ffmpeg.zip"
           $ffExtract = "$env:TEMP\ffmpeg_extract"
-          Invoke-WebRequest -Uri "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-full_build.zip" -OutFile $ffZip
+          Invoke-WebRequest -Uri "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-full_build.zip" -OutFile $ffZip
           Expand-Archive -Path $ffZip -DestinationPath $ffExtract -Force
           $root = Get-ChildItem $ffExtract -Directory | Select-Object -First 1
           New-Item -ItemType Directory -Path "installer/ffmpeg" -Force | Out-Null
