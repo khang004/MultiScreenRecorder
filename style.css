@@ -1,162 +1,153 @@
-﻿:root {
-  --bg: #0f131b;
-  --panel: #171d29;
-  --panel-2: #1f2737;
-  --border: #2a3448;
-  --text: #f4f6fa;
-  --muted: #9aa7bd;
-  --accent: #7c9cff;
-  --green: #22a06b;
-  --green-hover: #1d8a5c;
+:root {
+  color-scheme: light;
+  --bg: #eef1f7;
+  --surface: #ffffff;
+  --line: #cfd6e4;
+  --text: #151a26;
+  --muted: #55607a;
+  --action: #2f4fd0;
+  --on-action: #ffffff;
+  --a: #0f8f86;
+  --b: #b86e00;
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #121724;
+    --surface: #1b2233;
+    --line: #303a52;
+    --text: #eef1f8;
+    --muted: #a3aec6;
+    --action: #8ea6ff;
+    --on-action: #101626;
+    --a: #3fd0c3;
+    --b: #f2ae45;
+  }
 }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-  background: radial-gradient(circle at top center, #1b2438 0%, var(--bg) 52%);
+  font-family: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
   color: var(--text);
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 48px 20px 36px;
-  line-height: 1.55;
+  line-height: 1.6;
+  padding: 0 20px;
 }
 
-.container {
-  width: 100%;
-  max-width: 820px;
-}
+main, footer { max-width: 940px; margin: 0 auto; }
 
-.hero {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 44px 36px;
-  text-align: center;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
-}
-
-.badge {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--accent);
-  background: rgba(124, 156, 255, 0.12);
-  border: 1px solid rgba(124, 156, 255, 0.3);
-  padding: 5px 14px;
-  border-radius: 999px;
-  margin-bottom: 18px;
-}
+.hero { text-align: center; padding: 72px 0 44px; }
 
 h1 {
-  font-size: 36px;
+  font-size: clamp(34px, 7vw, 64px);
   font-weight: 800;
-  letter-spacing: -0.02em;
-  margin-bottom: 12px;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
 }
 
-.subtitle {
+.lead {
+  font-size: clamp(17px, 2.4vw, 21px);
   color: var(--muted);
-  font-size: 16px;
-  max-width: 580px;
-  margin: 0 auto 28px;
+  max-width: 32em;
+  margin: 16px auto 30px;
 }
 
-.cta-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
-  align-items: center;
-}
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 18px; }
 
-.btn-download {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: var(--green);
-  color: #fff;
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: 700;
-  padding: 15px 30px;
-  border-radius: 12px;
-  transition: transform 0.12s ease, background 0.15s ease;
-  box-shadow: 0 8px 24px rgba(34, 160, 107, 0.3);
-}
-
-.btn-download:hover {
-  background: var(--green-hover);
-  transform: translateY(-1px);
-}
-
-.btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  background: var(--panel-2);
+.btn {
+  padding: 13px 26px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
   color: var(--text);
-  border: 1px solid var(--border);
-  text-decoration: none;
-  font-size: 14px;
   font-weight: 600;
-  padding: 14px 22px;
-  border-radius: 12px;
-  transition: background 0.15s ease;
+  text-decoration: none;
 }
 
-.btn-secondary:hover {
-  background: #273145;
+.btn:hover { border-color: var(--action); }
+.btn.primary { background: var(--action); border-color: var(--action); color: var(--on-action); }
+.btn.primary:hover { filter: brightness(1.1); }
+a:focus-visible { outline: 3px solid var(--action); outline-offset: 3px; }
+
+.small { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+
+/* Hai màn hình minh họa */
+.stage { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: end; }
+.screen.one { --channel: var(--a); }
+.screen.two { --channel: var(--b); }
+
+.display {
+  aspect-ratio: 16 / 9;
+  background: var(--surface);
+  border: 6px solid var(--text);
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  position: relative;
 }
 
-.meta {
-  margin-top: 16px;
-  font-size: 13px;
-  color: var(--muted);
+.display b { font-size: clamp(16px, 2.6vw, 24px); color: var(--channel); }
+
+.rec {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
+.rec::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #e0414f;
+  animation: blink 1.6s ease-in-out infinite;
+}
+
+@keyframes blink { 50% { opacity: 0.25; } }
+
+.track { margin-top: 14px; font-size: 13px; color: var(--muted); }
+
+.track i {
+  display: block;
+  height: 28px;
+  margin-top: 6px;
+  background: var(--channel);
+  --wave: repeating-linear-gradient(90deg, #000 0 3px, transparent 3px 7px);
+  -webkit-mask: var(--wave);
+  mask: var(--wave);
+  clip-path: polygon(0 40%, 8% 15%, 15% 35%, 24% 0, 33% 30%, 45% 20%, 52% 42%, 63% 5%, 74% 33%, 86% 12%, 100% 40%, 100% 60%, 86% 88%, 74% 67%, 63% 95%, 52% 58%, 45% 80%, 33% 70%, 24% 100%, 15% 65%, 8% 85%, 0 60%);
+}
+
+.screen.two .track i { transform: scaleX(-1); }
+
+/* Tính năng */
 .features {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 14px;
-  margin-top: 22px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 64px;
+  padding-top: 36px;
+  border-top: 1px solid var(--line);
 }
 
-.card {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 20px;
+h2 { font-size: 17px; line-height: 1.4; margin-bottom: 8px; }
+.features p { font-size: 14px; color: var(--muted); }
+
+footer { text-align: center; padding: 56px 0 32px; font-size: 13px; }
+footer a { color: var(--action); }
+
+@media (max-width: 680px) {
+  .hero { padding-top: 48px; }
+  .stage, .features { grid-template-columns: 1fr; }
+  .features { gap: 24px; margin-top: 44px; }
 }
 
-.card h3 {
-  font-size: 15px;
-  margin-bottom: 6px;
-  color: var(--text);
-}
-
-.card p {
-  font-size: 13px;
-  color: var(--muted);
-}
-
-footer {
-  margin-top: 28px;
-  text-align: center;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-footer a {
-  color: var(--accent);
-  text-decoration: none;
-}
-
-footer a:hover {
-  text-decoration: underline;
+@media (prefers-reduced-motion: reduce) {
+  .rec::before { animation: none; }
 }
