@@ -10,10 +10,7 @@
 [![Platform](https://img.shields.io/badge/Nền%20tảng-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/khang004/MultiScreenRecorder/releases/latest)
 [![No Admin](https://img.shields.io/badge/Cài%20đặt-Không%20cần%20Admin-22a06b?style=for-the-badge)](https://khang004.github.io/MultiScreenRecorder/)
 
-[**⬇ Tải bản cài đặt (.exe)**](https://github.com/khang004/MultiScreenRecorder/releases/download/v1.2.1/MultiScreenRecorder-Setup-v1.2.1.exe) &nbsp;·&nbsp;
 [**🌐 Trang tải web**](https://khang004.github.io/MultiScreenRecorder/) &nbsp;·&nbsp;
-[**📦 Tất cả phiên bản**](https://github.com/khang004/MultiScreenRecorder/releases)
-
 </div>
 
 ---
