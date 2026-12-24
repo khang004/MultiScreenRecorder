@@ -69,9 +69,3 @@
 ---
 _**Nền tảng Linux sẽ sớm được phát hành**_
 ....
----
-
-## 📄 Giấy phép FFmpeg (GPLv3)
-
-Bộ cài đi kèm `ffmpeg.exe` (`ffmpeg-9.1-full_build` từ gyan.dev, phát hành theo giấy phép **GPLv3**) cùng đầy đủ tệp `LICENSE` và `README.txt` trong thư mục cài đặt ứng dụng.  
-Mã nguồn FFmpeg tương ứng: [gyan.dev/ffmpeg/builds](https://www.gyan.dev/ffmpeg/builds/) · [ffmpeg.org/download.html](https://ffmpeg.org/download.html).
