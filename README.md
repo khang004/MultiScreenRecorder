@@ -59,13 +59,16 @@
 
 ---
 
-## ⚙️ Yêu cầu hệ thống
+## Hoạt động trên nền tảng Windowns 
 
 - **Hệ điều hành:** Windows 10 (2004 trở lên) hoặc Windows 11 (64-bit).
 - **GPU:** Khuyến nghị NVIDIA (hỗ trợ `h264_nvenc` để quay mượt 60 FPS), hoặc CPU bất kỳ (tự động dùng `libx264`).
 - **Thư mục lưu mặc định:** `Videos\MultiScreenRecorder` (có thể đổi trong **⚙ Cài đặt → 📁 Thư mục**).
 - **Cài đặt cá nhân:** Lưu tự động tại `%AppData%\MultiScreenRecorder\settings.json` (được giữ nguyên khi cập nhật hoặc gỡ cài đặt).
 
+---
+_**Nền tảng Linux sẽ sớm được phát hành**_
+....
 ---
 
 ## 📄 Giấy phép FFmpeg (GPLv3)
