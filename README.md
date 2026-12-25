@@ -10,9 +10,7 @@
 [![Platform](https://img.shields.io/badge/Nền%20tảng-Windows%2010%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/khang004/MultiScreenRecorder/releases/latest)
 [![No Admin](https://img.shields.io/badge/Cài%20đặt-Không%20cần%20Admin-22a06b?style=for-the-badge)](https://khang004.github.io/MultiScreenRecorder/)
 
-[**⬇ Tải bản cài đặt (.exe)**](https://github.com/khang004/MultiScreenRecorder/releases/download/v1.2.1/MultiScreenRecorder-Setup-v1.2.1.exe) &nbsp;·&nbsp;
 [**🌐 Trang tải web**](https://khang004.github.io/MultiScreenRecorder/) &nbsp;·&nbsp;
-[**📦 Tất cả phiên bản**](https://github.com/khang004/MultiScreenRecorder/releases)
 
 </div>
 
@@ -66,10 +64,3 @@
 - **GPU:** Khuyến nghị NVIDIA (hỗ trợ `h264_nvenc` để quay mượt 60 FPS), hoặc CPU bất kỳ (tự động dùng `libx264`).
 - **Thư mục lưu mặc định:** `Videos\MultiScreenRecorder` (có thể đổi trong **⚙ Cài đặt → 📁 Thư mục**).
 - **Cài đặt cá nhân:** Lưu tự động tại `%AppData%\MultiScreenRecorder\settings.json` (được giữ nguyên khi cập nhật; có tùy chọn xóa khi gỡ cài đặt).
-
----
-
-## 📄 Giấy phép FFmpeg (GPLv3)
-
-Bộ cài đi kèm `ffmpeg.exe` (`ffmpeg-9.1-full_build` từ gyan.dev, phát hành theo giấy phép **GPLv3**) cùng đầy đủ tệp `LICENSE` và `README.txt` trong thư mục cài đặt ứng dụng.  
-Mã nguồn FFmpeg tương ứng: [gyan.dev/ffmpeg/builds](https://www.gyan.dev/ffmpeg/builds/) · [ffmpeg.org/download.html](https://ffmpeg.org/download.html).
