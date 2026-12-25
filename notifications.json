@@ -3,10 +3,10 @@
     {
       "id": "25-12-2026",
       "title": "Cập nhật bổ sung cho phiên bản 1.2.1",
-      "message": "Cải thiện về UI và thêm tính năng thu âm microphone",
-      "type": "info",
-      "date": "",
-      "actionText": "",
+      "message": "Cải thiện giao diện và bổ sung tính năng thu âm Microphone:\n• Thêm tính năng thu âm Micro riêng cho từng màn hình (trộn chung 1 track AAC với tiếng ứng dụng).\n• Thêm tab 🎙 Micro trong Cài đặt để chọn Micro rời (USB, tai nghe Bluetooth...) kèm nút Làm mới.\n• Tăng âm lượng thu Micro (+8 dB kèm limiter mềm chống vỡ tiếng).\n• Tối ưu giao diện cho màn hình nhỏ & DPI cao (thu gọn thanh tiêu đề, thanh trạng thái, footer tối giản, tự cuộn không cắt nút).\n• Khung xem trước màn hình tự giãn to khi phóng to cửa sổ (640px sắc nét).\n• Nâng cấp giao diện thông báo có phiên bản mới rõ ràng, dễ đọc hơn.",
+      "type": "update",
+      "date": "25-12-2026",
+      "actionText": "Kiểm tra cập nhật ngay",
       "actionUrl": ""
     }
   ]
