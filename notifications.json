@@ -1,10 +1,10 @@
 {
   "notifications": [
     {
-      "id": "",
-      "title": "",
-      "message": "",
-      "type": "",
+      "id": "25-12-2026",
+      "title": "Cập nhật bổ sung cho phiên bản 1.2.1",
+      "message": "Cải thiện về UI và thêm tính năng thu âm microphone",
+      "type": "info",
       "date": "",
       "actionText": "",
       "actionUrl": ""
